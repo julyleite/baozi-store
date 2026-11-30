@@ -18,4 +18,4 @@ Spring Data JPA e banco H2, no padrao MVC (packages model, repository e controll
 | POST / GET | /api/pedidos |
 | GET / PUT / DELETE | /api/pedidos/{id} |
 
-Testes: importe `postman/baozi-store.postman_collection.json` no Postman e ajuste a variavel `baseUrl`.
+
